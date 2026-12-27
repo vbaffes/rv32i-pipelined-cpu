@@ -2,7 +2,7 @@
 
 A 32-bit RISC-V (`RV32I`) pipelined processor implemented in Verilog HDL, featuring full data forwarding, load-use hazard stalling, register file bypassing, and control hazard flushing.
 
-![CPU Architecture Diagram](cpu_final.drawio.png)
+![CPU Architecture Diagram](cpu_final.drawio.png))
 
 ## Features
 * **Full RV32I Base Integer Instruction Set:** Supports R-type, I-type, S-type, B-type, U-type (`lui`, `auipc`), and J-type (`jal`, `jalr`) instructions, including sub-word loads/stores (`lb`, `lbu`, `lh`, `lhu`, `lw`, `sb`, `sh`, `sw`) and all 6 branch conditions.
